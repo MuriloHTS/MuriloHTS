@@ -4,9 +4,15 @@ Desenvolvedor **back-end Java** com 3 anos de experiência construindo e mantend
 
 > A maior parte do meu código profissional fica em repositórios privados da empresa. Aqui ficam meus estudos e projetos pessoais.
 
+## 🚀 Projeto em destaque
+
+**[folha-pagamento-microsservicos](https://github.com/MuriloHTS/folha-pagamento-microsservicos)** — folha de pagamento do setor público em dois microsserviços com **Java 21, Spring Boot 3, Apache Kafka e PostgreSQL**.
+Consumidor idempotente com retry e dead letter topic, fechamento da folha sem N+1 (verificado em teste), testes de integração com **Testcontainers** e CI no GitHub Actions que sobe a stack completa com Docker Compose.
+
 ## 🛠️ Stack
 
 - **Back-end:** Java · Spring Boot · APIs REST
+- **Mensageria:** Apache Kafka (projeto pessoal)
 - **Banco de dados:** PostgreSQL · Oracle (PL/SQL) · SQL Server
 - **Qualidade:** JUnit · Mockito · TDD · Code review
 - **Ferramentas:** Git · GitHub · Docker · Scrum/Kanban
